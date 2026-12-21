@@ -140,6 +140,15 @@ footer {
   border-radius: 6px;
   margin-right: auto;
 }
+.school {
+  font-size: 13px;
+  font-weight: bold;
+  color: #34465f;
+  background: #e3e8ef;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-right: auto;
+}
 </style>
 </head>
 
@@ -200,38 +209,21 @@ function openGeoGebra(command) {
 }
 
 function openEpicycloid() {
-  const command =
-    "R=3;" +
-    "k=Slider(1,3,1);" +
-    "r=R/k;" +
-    "t=Slider(0,2*pi,0.01);" +
-    "C=((R+r)*cos(t),(R+r)*sin(t));" +
-    "a=Circle((0,0),R);" +
-    "b=Circle(C,r);" +
-    "P=((R+r)*cos(t)-r*cos((R+r)/r*t),(R+r)*sin(t)-r*sin((R+r)/r*t));" +
-    "e=Curve((R+r)*cos(u)-r*cos((R+r)/r*u),(R+r)*sin(u)-r*sin((R+r)/r*u),u,0,2*pi);" +
-    "SetTrace(P,true)";
-
-  openGeoGebra(command);
+  window.open(
+  "https://www.geogebra.org/material/iframe/id/vazwskch/width/1200/height/700/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false",
+  "_blank"
+);
 }
 
 function openHypocycloid() {
-  const command =
-    "R=3;" +
-    "k=Slider(2,6,2);" +
-    "r=R/k;" +
-    "t=Slider(0,2*pi,0.01);" +
-    "C=((R-r)*cos(t),(R-r)*sin(t));" +
-    "a=Circle((0,0),R);" +
-    "b=Circle(C,r);" +
-    "P=((R-r)*cos(t)+r*cos((R-r)/r*t),(R-r)*sin(t)-r*sin((R-r)/r*t));" +
-    "e=Curve((R-r)*cos(u)+r*cos((R-r)/r*u),(R-r)*sin(u)-r*sin((R-r)/r*u),u,0,2*pi);" +
-    "SetTrace(P,true)";
-
-  openGeoGebra(command);
+  window.open(
+    "https://www.geogebra.org/material/iframe/id/n4bmfcrd/width/1200/height/700/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false",
+    "_blank"
+  );
 }
 
 </script>
+
 
 </body>
 </html>
