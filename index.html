@@ -209,15 +209,19 @@ function openGeoGebra(command) {
 }
 
 function openEpicycloid() {
+  const w = window.innerWidth;
+  const h = window.innerHeight;
   window.open(
-  "https://www.geogebra.org/material/iframe/id/vazwskch/width/1200/height/700/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false",
-  "_blank"
-);
+    `https://www.geogebra.org/material/iframe/id/vazwskch/width/${w}/height/${h}/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false`,
+    "_blank"
+  );
 }
 
 function openHypocycloid() {
+  const w = window.innerWidth;
+  const h = window.innerHeight;
   window.open(
-    "https://www.geogebra.org/material/iframe/id/n4bmfcrd/width/1200/height/700/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false",
+    `https://www.geogebra.org/material/iframe/id/n4bmfcrd/width/${w}/height/${h}/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false`,
     "_blank"
   );
 }
